@@ -25,12 +25,12 @@ Most horoscope sites never say where a prediction comes from. Jataka shows its w
 
 ## Screenshots
 
-|                                                                                      |                                                                                       |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| ![Today](docs/screenshots/today.jpg)                                                 | ![Life](docs/screenshots/life.jpg)                                                    |
+|                                                                                       |                                                                                           |
+| ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| ![Today](docs/screenshots/today.jpg)                                                  | ![Life](docs/screenshots/life.jpg)                                                        |
 | **Today.** The day's reading and panchang. Pillars rise with your score in each sign. | **Life.** Marriage, job, money and more on palm leaves. Tap the open one to turn it over. |
-| ![Timing](docs/screenshots/timing.jpg)                                               | ![Kundli](docs/screenshots/fold.jpg)                                                  |
-| **Timing.** Long good and hard periods, dashas, and every Sade Sati in 100 years.    | **Kundli.** The stars you were born under fly into their signs.                       |
+| ![Timing](docs/screenshots/timing.jpg)                                                | ![Kundli](docs/screenshots/fold.jpg)                                                      |
+| **Timing.** Long good and hard periods, dashas, and every Sade Sati in 100 years.     | **Kundli.** The stars you were born under fly into their signs.                           |
 
 <p align="center">
   <img src="docs/screenshots/mobile-english.jpg" width="200" alt="Kundli on a phone, in English" />
@@ -41,13 +41,13 @@ Most horoscope sites never say where a prediction comes from. Jataka shows its w
 
 ## Features
 
-| View          | What it shows                                                                                    |
-| ------------- | ------------------------------------------------------------------------------------------------ |
-| **Today**     | Daily reading, four weeks ahead, tithi, nakshatra, yoga, karana, sunrise and Rahu Kalam by city  |
-| **Life**      | The most asked questions, plus readings on career, money, love, home, mind and fortune           |
-| **Timing**    | Jupiter and Saturn periods, mahadasha and antardasha, Sade Sati dates                            |
-| **Kundli**    | Lagna, Chandra and Navamsa charts, and a printable PDF                                           |
-| **Birth sky** | The planets at your birth. Turn the toothed wheel to move through the years                      |
+| View          | What it shows                                                                                   |
+| ------------- | ----------------------------------------------------------------------------------------------- |
+| **Today**     | Daily reading, four weeks ahead, tithi, nakshatra, yoga, karana, sunrise and Rahu Kalam by city |
+| **Life**      | The most asked questions, plus readings on career, money, love, home, mind and fortune          |
+| **Timing**    | Jupiter and Saturn periods, mahadasha and antardasha, Sade Sati dates                           |
+| **Kundli**    | Lagna, Chandra and Navamsa charts, and a printable PDF                                          |
+| **Birth sky** | The planets at your birth. Turn the toothed wheel to move through the years                     |
 
 - Search covers Indian cities, towns and villages, by old and new names, and larger cities worldwide.
 - Installs as an app and opens offline after the first visit.
