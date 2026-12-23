@@ -1,0 +1,228 @@
+{
+  "nakshatra": [
+    {
+      "ch": 16,
+      "st": 1,
+      "text": "A person born when the Moon passes through the asterism of Aswini will be fond of ornaments, will be of fine appearance, will be popular, skilled in work and intelligent."
+    },
+    {
+      "ch": 16,
+      "st": 1,
+      "text": "A person born when the Moon passes through the asterism of Bharani will be successful at work, truthful, free from diseases, able and free from grief."
+    },
+    {
+      "ch": 16,
+      "st": 2,
+      "text": "A person born when the Moon passes through the asterism of Krittika will be a glutton, fond of the wives of other men, of bright appearance and of wide-spread fame."
+    },
+    {
+      "ch": 16,
+      "st": 2,
+      "text": "A person born when the Moon passes through the asterism of Rohini will be truthful, will not covet the property of other men, will be of cleanly habits, of sweet speech, of firm views, and of fine appearance."
+    },
+    {
+      "ch": 16,
+      "st": 3,
+      "text": "A person born when the Moon passes through the asterism of Mrigasirsha will be of no firm principles, will be able, timid, of good speech, of active habits, rich and will indulge in sexual pleasures."
+    },
+    {
+      "ch": 16,
+      "st": 3,
+      "text": "A person born when the Moon passes through the asterism of Ardra will be insincere, of irascible temper, ungrateful, indulge in torture and be addicted to wicked deeds."
+    },
+    {
+      "ch": 16,
+      "st": 4,
+      "text": "A person born when the Moon passes through the asterism of Punarvasu will be devout and of patient habits, will live in comfort, will be good-natured, quiet, of wrong views, sickly, thirsty and pleased with trifles."
+    },
+    {
+      "ch": 16,
+      "st": 5,
+      "text": "A person born when the Moon passes through the asterism of Pushya will have a control over his desires, will be generally liked, learned in the Sastras, rich and will be fond of acts of charity."
+    },
+    {
+      "ch": 16,
+      "st": 5,
+      "text": "A person born when the Moon passes through the asterism of Aslesha will not be attentive to the work of other men, will be a promiscuous eater, will be sinful, ungrateful and skilled in cheating other men."
+    },
+    {
+      "ch": 16,
+      "st": 6,
+      "text": "A person born when the Moon passes through the asterism of Magha will have numerous servants, will be very rich, will live in comfort, will worship the Devas and Pitris and will be engaged in important works."
+    },
+    {
+      "ch": 16,
+      "st": 6,
+      "text": "A person born when the Moon passes through the asterism of P. Phalguni will be of sweet speech, will be liberal in his gifts, of fine appearance, of wandering habits and will serve under kings."
+    },
+    {
+      "ch": 16,
+      "st": 7,
+      "text": "A person born when the Moon passes through the asterism of U. Phalguni will be generally liked, will earn money by his learning and will live in comfort."
+    },
+    {
+      "ch": 16,
+      "st": 7,
+      "text": "A person born when the Moon passes through the asterism of Hasta will be of active habits, full of resources, shameless, merciless and a thief and a drunkard."
+    },
+    {
+      "ch": 16,
+      "st": 8,
+      "text": "A person born when the Moon passes through the asterism of Chittra will wear cloths and flowers of various colours and will have beautiful eyes and limbs."
+    },
+    {
+      "ch": 16,
+      "st": 8,
+      "text": "A person born when the Moon passes through the asterism of Swati will be of a mild and quiet nature, will control his passion, will be skilled in trade, will be merciful, of sweet speech and disposed to do acts of charity."
+    },
+    {
+      "ch": 16,
+      "st": 9,
+      "text": "A person born when the Moon passes through the asterism of Visakha will be jealous of another's prosperity, will be a niggard, of bright appearance, of distinct speech, skilled in earning money and disposed to bring about quarrels among men."
+    },
+    {
+      "ch": 16,
+      "st": 9,
+      "text": "A person born when the Moon passes through the asterism of Anuradha will be rich, will live in foreign lands, will be unable to bear hunger and disposed to wander from place to place."
+    },
+    {
+      "ch": 16,
+      "st": 10,
+      "text": "A person born when the Moon passes through the asterism of Jyeshta will have few friends, will be very cheerful, virtuous, and of irascible temper."
+    },
+    {
+      "ch": 16,
+      "st": 10,
+      "text": "A person born when the Moon passes through the asterism of Moola will be haughty, rich, happy, not disposed to injure other men, of firm views and will live in luxury."
+    },
+    {
+      "ch": 16,
+      "st": 11,
+      "text": "A person born when the Moon passes through the asterism of P. Ashadha will have an agreeable wife, will be proud and attached to friends."
+    },
+    {
+      "ch": 16,
+      "st": 11,
+      "text": "A person born when the Moon passes through the asterism of U. Ashadha will be obedient, will be learned in the rules of virtue, will possess many friends, will be grateful and return favours received and will be generally liked."
+    },
+    {
+      "ch": 16,
+      "st": 12,
+      "text": "A person born when the Moon passes through the asterism of Sravana will be prosperous and learned, will have a liberal-minded wife, will be rich, and of widespread fame."
+    },
+    {
+      "ch": 16,
+      "st": 12,
+      "text": "A person born when the Moon passes through the asterism of Dhanishta will be liberal in gifts, rich, valiant, fond of music and will be a niggard."
+    },
+    {
+      "ch": 16,
+      "st": 13,
+      "text": "A person born when the Moon passes through the asterism of Satabhishak will be harsh in his speech, will be truthful, will suffer grief, will conquer his enemies, will thoughtlessly engage in work and will be of independent ways."
+    },
+    {
+      "ch": 16,
+      "st": 13,
+      "text": "A person born when the Moon passes through the asterism of P. Bhadrapada will suffer from grief, will place his wealth at the disposal of his wife, will be of distinct speech and will be a niggard."
+    },
+    {
+      "ch": 16,
+      "st": 14,
+      "text": "A person born when the Moon passes through the asterism of U. Bhadrapada will be an able speaker, will be happy, will possess children and grand-children, will conquer his enemies and will be virtuous."
+    },
+    {
+      "ch": 16,
+      "st": 14,
+      "text": "A person born when the Moon passes through the asterism of Revati will possess perfect limbs, will be liked by all people, valiant in fight, will never covet the property of other men and will be rich."
+    }
+  ],
+  "moonSign": [
+    {
+      "ch": 17,
+      "st": 1,
+      "text": "A person born with the Moon in sign Aries will have round red eyes, will be fond of vegetable food and will eat hot meals but in a moderate degree; will be of a quickly relenting nature, will be fond of travels and of sexual union; will be of weak knees; will possess no permanent wealth; will be fond of fight and of women; will be skilled in serving under other men; will have disfigured nails […]; will be haughty, will be the eldest of his brothers; will have lines in his hand of the shape of the weapon known as Sakti; will be fickle-minded and will be afraid of water."
+    },
+    {
+      "ch": 17,
+      "st": 2,
+      "text": "A person born with the Moon in sign Taurus will be of fine appearance and of beautiful gait; will possess large thighs and face; will possess marks on his back, face or sides; will be liberal in his gifts; will bear misfortunes; will possess great influence and authority; will have a large hump on the neck; will have daughters; will suffer from phlegmatic affections; will be separated from his kinsmen, wealth and sons; will be liked by all men; will be of patient nature; will be a great eater; will be fond of women; will be attached to his friends and will be happy both in middle age and old age."
+    },
+    {
+      "ch": 17,
+      "st": 3,
+      "text": "A person born with the Moon in sign Gemini will be fond of women, will be skilled in sexual union; will possess red eyes; will be learned in the Sastras; will carry messages; will possess curling hairs and a sharp intellect; will be skilled in wit, in discovering the thoughts of other men and in game; will possess beautiful features; will be of sweet speech; will be a great eater; will be fond of music, and skilled in the rules of dance; […]; and will possess an elevated nose."
+    },
+    {
+      "ch": 17,
+      "st": 4,
+      "text": "A person born with the Moon in sign Cancer will walk fast with his body bent; will have a high hip; will be subject to the influence of women; will have an excellent friend; will be learned in Astrology; will have numerous houses; will have a wealth which will increase and decrease as the Moon; will be short; will possess a thick neck; will be capable of being won over by kind words; will be attached to his friends and will be fond of water and forests."
+    },
+    {
+      "ch": 17,
+      "st": 5,
+      "text": "A person born with the Moon in sign Leo will be of irascible temper, of large cheeks, broad face and brown eyes […]; will hate women; will be fond of animal food, forests and hills; will continue angry at trifles for a long time; will be afflicted with pains caused by hunger, thirst, stomach-ache, tooth-ache as well as purely mental anxieties; will be liberal in his gifts; will be bold in fight; will be of fixed principles; will be haughty and attached to his mother."
+    },
+    {
+      "ch": 17,
+      "st": 6,
+      "text": "A person born with the Moon in sign Virgo will have lovely eyes and slow gait through modesty; will have his shoulders and arms sunk or depressed; will live in comfort; will have soft body and speech; will be truthful, will be skilled in dance, music, painting and book-making; will be learned in the Sastras; will be virtuous and intelligent, will be fond of sexual union; will enjoy the house and property of other men; will live in foreign lands; will be of sweet speech; and will have daughters […]."
+    },
+    {
+      "ch": 17,
+      "st": 7,
+      "text": "A person born with the Moon in sign Libra will respect the Devas, Brahmins, and holy men; will be intelligent, will never covet the property of other men; will be learned in the Vedas; will be subject to the influence of women; will be tall; will have a raised nose […] and fond of travels; will be rich; will be a trader; will bear the name of a Deva coupled with an excellent surname granted by a body of learned men; will be sickly; will protect his family and will be disgraced and rejected by his kinsmen."
+    },
+    {
+      "ch": 17,
+      "st": 8,
+      "text": "A person born with the Moon in sign Scorpio will have broad eyes, a broad breast and round shanks, thighs and knees; will be separated from his parents and preceptors; will be afflicted with diseases when young; will be respected by the king's family; will be of brown colour; will not be of a straightforward nature; will have lines in his hand and feet of the shape of the fish, the Vajrayudha or a bird; and will endeavor to conceal his sins."
+    },
+    {
+      "ch": 17,
+      "st": 9,
+      "text": "A person born with the Moon in sign Sagittari will have a long face and neck; will inherit his father's property; will be liberal in his gift; will be a literary author; will be powerful and skilled in speech; will have large teeth, ears, lips and nose, will engage in numerous works; will be skilled in fine arts; will have indistinct shoulders, disfigured nails and large arms; will be of a deep and inventive intellect, will be a man of right understanding; will hate his kinsmen; will never yield to compulsion but only to kind treatment."
+    },
+    {
+      "ch": 17,
+      "st": 10,
+      "text": "A person born with the Moon in sign Capricorn will be ever attached to his wife and children; will do deeds of virtue for outward show; will have weak lower limbs, good eyes and a thin waist; will readily understand what is spoken; will be liked by all and slow at work; will not bear cold; will be of a wandering nature, liberal or powerful and a literary author; will be a niggard […]; will be shameless and merciless."
+    },
+    {
+      "ch": 17,
+      "st": 11,
+      "text": "A person born with the Moon in sign Aquarius will have a neck like that of the camel, a body covered with muscles, rough and covered with hair; will be tall; will have large feet, thighs, back, buttocks, face and lower belly […]; will be attached to the wives and property of other men and do wicked deeds; will rise and fall by turns; will be fond of flowers and perfumes; and will be attached to friends and will walk without feeling tired."
+    },
+    {
+      "ch": 17,
+      "st": 12,
+      "text": "A person born with the Moon in sign Pisces will be a dealer in the produce of the sea and enjoy the property of other men; will be fond of his wife and clothes; will have perfect limbs, a bright body, long nose and large head, will put his enemies to disgrace, will be subject to the influence of women, will have beautiful eyes, and will be fair; will enjoy hidden treasure; will be rich, and learned."
+    }
+  ],
+  "yoga": {
+    "Sunapha": {
+      "ch": 13,
+      "st": 5,
+      "text": "A person born in a Sunapha yoga will be possessed of self-acquired property, will be a king or will resemble a king, and will be a man of intelligence, wealth and renown."
+    },
+    "Anapha": {
+      "ch": 13,
+      "st": 5,
+      "text": "A person born in an Anapha yoga will be a man of influence and authority, will be free from diseases, will have a control over his passions, will be of great renown, will be in the enjoyment of all manner of pleasures, will wear neat dress and will be free from grief."
+    },
+    "Durudhura": {
+      "ch": 13,
+      "st": 6,
+      "text": "A person born in a Durudhura yoga will be in the enjoyment of all manner of pleasures, will be possessed of wealth and carriage, will be liberal in his gift and will have good servants."
+    },
+    "Kemadruma": {
+      "ch": 13,
+      "st": 6,
+      "text": "A person born in a Kemadruma yoga, though he may belong to a king's family, will be dirty, afflicted with grief, will do deeds not suited to his rank in life, will be poor, will serve under others and will be wicked."
+    }
+  },
+  "adhi": {
+    "ch": 13,
+    "st": 2,
+    "text": "If the benefic planets occupy the 6th, 7th and the 8th houses from the Moon, the yoga is known as Adhiyoga. A person born in this yoga will become a general, a minister or a king and will be in the enjoyment of great pleasures and wealth with subdued enemies and long life and free from diseases and fear."
+  }
+}

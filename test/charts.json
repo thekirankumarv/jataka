@@ -1,0 +1,209 @@
+{
+  "source": "Swiss Ephemeris 2.10.03, Moshier, SIDM_LAHIRI, mean node, apparent geocentric",
+  "charts": [
+    {
+      "name": "Delhi 1990",
+      "local": "1990-08-15T06:30",
+      "zone": "Asia/Kolkata",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "utc": "1990-08-15T01:00:00Z",
+      "ayanamsa": 23.73012,
+      "lagna": 125.97662,
+      "planets": {
+        "Sun": 118.23483,
+        "Moon": 46.55286,
+        "Mars": 27.39071,
+        "Mercury": 145.31574,
+        "Jupiter": 95.57084,
+        "Venus": 97.63906,
+        "Saturn": 266.15736,
+        "Rahu": 282.76236
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": false,
+        "Jupiter": false,
+        "Venus": false,
+        "Saturn": true,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Moon",
+        "end": "1995-09-15T11:13:18Z"
+      }
+    },
+    {
+      "name": "Bengaluru 1975",
+      "local": "1975-01-14T23:45",
+      "zone": "Asia/Kolkata",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "utc": "1975-01-14T18:15:00Z",
+      "ayanamsa": 23.51321,
+      "lagna": 171.24691,
+      "planets": {
+        "Sun": 270.4464,
+        "Moon": 296.02777,
+        "Mars": 241.37324,
+        "Mercury": 285.90938,
+        "Jupiter": 322.28789,
+        "Venus": 287.11911,
+        "Saturn": 81.22896,
+        "Rahu": 224.3549
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": false,
+        "Jupiter": false,
+        "Venus": false,
+        "Saturn": true,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Mars",
+        "end": "1980-08-15T20:02:53Z"
+      }
+    },
+    {
+      "name": "Kolkata wartime 1943",
+      "local": "1943-06-10T04:20",
+      "zone": "Asia/Kolkata",
+      "lat": 22.5626,
+      "lon": 88.363,
+      "utc": "1943-06-09T21:50:00Z",
+      "ayanamsa": 23.06379,
+      "lagna": 30.65719,
+      "planets": {
+        "Sun": 55.10606,
+        "Moon": 131.7921,
+        "Mars": 346.90043,
+        "Mercury": 34.82955,
+        "Jupiter": 92.60843,
+        "Venus": 99.49108,
+        "Saturn": 53.23081,
+        "Rahu": 115.98125
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": false,
+        "Jupiter": false,
+        "Venus": false,
+        "Saturn": false,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Ketu",
+        "end": "1944-03-31T10:49:13Z"
+      }
+    },
+    {
+      "name": "New York DST 1988",
+      "local": "1988-07-04T14:10",
+      "zone": "America/New_York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "utc": "1988-07-04T18:10:00Z",
+      "ayanamsa": 23.69777,
+      "lagna": 181.19164,
+      "planets": {
+        "Sun": 79.26136,
+        "Moon": 326.54747,
+        "Mars": 331.86857,
+        "Mercury": 58.29642,
+        "Jupiter": 33.10716,
+        "Venus": 50.22839,
+        "Saturn": 244.51418,
+        "Rahu": 323.6343
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": false,
+        "Jupiter": false,
+        "Venus": false,
+        "Saturn": true,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Jupiter",
+        "end": "1996-08-26T00:01:12Z"
+      }
+    },
+    {
+      "name": "Sydney DST 2005",
+      "local": "2005-12-25T18:05",
+      "zone": "Australia/Sydney",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "utc": "2005-12-25T07:05:00Z",
+      "ayanamsa": 23.93986,
+      "lagna": 43.78969,
+      "planets": {
+        "Sun": 249.64648,
+        "Moon": 176.15042,
+        "Mars": 15.71008,
+        "Mercury": 231.9256,
+        "Jupiter": 198.24195,
+        "Venus": 277.5106,
+        "Saturn": 106.39325,
+        "Rahu": 345.41074
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": false,
+        "Jupiter": false,
+        "Venus": true,
+        "Saturn": true,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Mars",
+        "end": "2011-07-03T20:25:40Z"
+      }
+    },
+    {
+      "name": "London 2020",
+      "local": "2020-02-29T00:15",
+      "zone": "Europe/London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "utc": "2020-02-29T00:15:00Z",
+      "ayanamsa": 24.13415,
+      "lagna": 206.30886,
+      "planets": {
+        "Sun": 315.73783,
+        "Moon": 14.18146,
+        "Mars": 254.50044,
+        "Mercury": 309.64739,
+        "Jupiter": 265.22781,
+        "Venus": 0.19554,
+        "Saturn": 273.93372,
+        "Rahu": 70.98027
+      },
+      "retrograde": {
+        "Sun": false,
+        "Moon": false,
+        "Mars": false,
+        "Mercury": true,
+        "Jupiter": false,
+        "Venus": false,
+        "Saturn": false,
+        "Rahu": true
+      },
+      "firstDasha": {
+        "lord": "Venus",
+        "end": "2038-11-21T08:13:56Z"
+      }
+    }
+  ]
+}
